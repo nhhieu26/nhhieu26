@@ -1,4 +1,4 @@
-// Sinh thẻ SVG "Most Used Languages" từ TẤT CẢ repo (kể cả private) của chủ token.
+// Sinh thẻ SVG "Most Used Languages" từ các repo PUBLIC của chủ token (bỏ qua private).
 // Dùng: GITHUB_TOKEN=... node scripts/languages.mjs <thư-mục-output>
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -20,7 +20,7 @@ async function gql(query, variables) {
 const QUERY = `query($cursor: String) {
   viewer {
     login
-    repositories(ownerAffiliations: OWNER, isFork: false, first: 100, after: $cursor) {
+    repositories(ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false, first: 100, after: $cursor) {
       pageInfo { hasNextPage endCursor }
       nodes {
         name isPrivate
@@ -92,7 +92,7 @@ function render(theme) {
   </style>
   <rect x="0.5" y="0.5" rx="6" width="${W - 1}" height="${H - 1}" fill="${theme.bg}"/>
   <text x="${PAD}" y="35" class="title">Most Used Languages</text>
-  <text x="${W - PAD}" y="35" class="note" text-anchor="end">${repoCount} repos · ${privateCount} private</text>
+  <text x="${W - PAD}" y="35" class="note" text-anchor="end">${repoCount} public repos</text>
   <mask id="m"><rect x="0" y="0" width="${barW}" height="8" rx="4" fill="#fff"/></mask>
   <g transform="translate(${PAD}, ${BAR_Y})" mask="url(#m)">${segments}</g>
   ${items}
