@@ -1,0 +1,42 @@
+name: Generate languages card
+
+on:
+  schedule: # mỗi ngày lúc 01:15 UTC
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/languages.mjs
+      - .github/workflows/languages.yml
+
+concurrency:
+  group: languages-card
+  cancel-in-progress: true
+
+jobs:
+  build:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generate SVG (all repos, including private)
+        env:
+          # PAT có quyền đọc repo private (scope "repo"); GITHUB_TOKEN mặc định không đủ
+          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: node scripts/languages.mjs languages
+      - name: Commit & Push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add languages
+          git diff --quiet --cached && exit 0
+          git commit -m "Update languages card"
+          git pull --rebase origin main
+          git push
