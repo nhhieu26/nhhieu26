@@ -4,7 +4,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nhhieu26&layout=compact&langs_count=8&hide_border=true&theme=github_dark">
-    <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nhhieu26&layout=compact&langs_count=8&hide_border=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhhieu26/nhhieu26/main/languages/languages-dark.svg">
+    <img alt="Most used languages" src="https://raw.githubusercontent.com/nhhieu26/nhhieu26/main/languages/languages-light.svg">
   </picture>
 </p>
