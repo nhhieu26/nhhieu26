@@ -9,14 +9,14 @@
   <text x="25" y="35" class="title">Most Used Languages</text>
   <text x="470" y="35" class="note" text-anchor="end">11 public repos</text>
   <mask id="m"><rect x="0" y="0" width="445" height="8" rx="4" fill="#fff"/></mask>
-  <g transform="translate(25, 55)" mask="url(#m)"><rect x="0.00" y="0" width="325.26" height="8" fill="#3178c6"/><rect x="325.26" y="0" width="39.85" height="8" fill="#b07219"/><rect x="365.11" y="0" width="18.82" height="8" fill="#f34b7d"/><rect x="383.94" y="0" width="16.71" height="8" fill="#f1e05a"/><rect x="400.64" y="0" width="11.49" height="8" fill="#e34c26"/><rect x="412.13" y="0" width="6.89" height="8" fill="#4F5D95"/><rect x="419.02" y="0" width="6.83" height="8" fill="#663399"/><rect x="425.85" y="0" width="3.95" height="8" fill="#00B4AB"/><rect x="429.80" y="0" width="3.52" height="8" fill="#244776"/><rect x="433.32" y="0" width="3.32" height="8" fill="#ff3e00"/><rect x="436.64" y="0" width="2.85" height="8" fill="#f7523f"/><rect x="439.48" y="0" width="2.85" height="8" fill="#3572A5"/><rect x="442.33" y="0" width="2.19" height="8" fill="#DA3434"/><rect x="444.52" y="0" width="0.19" height="8" fill="#F05138"/><rect x="444.71" y="0" width="0.16" height="8" fill="#555555"/><rect x="444.87" y="0" width="0.09" height="8" fill="#89e051"/><rect x="444.96" y="0" width="0.02" height="8" fill="#384d54"/><rect x="444.98" y="0" width="0.02" height="8" fill="#A97BFF"/><rect x="445.00" y="0" width="0.00" height="8" fill="#438eff"/></g>
+  <g transform="translate(25, 55)" mask="url(#m)"><rect x="0.00" y="0" width="325.38" height="8" fill="#3178c6"/><rect x="325.38" y="0" width="39.81" height="8" fill="#b07219"/><rect x="365.19" y="0" width="18.80" height="8" fill="#f34b7d"/><rect x="383.99" y="0" width="16.69" height="8" fill="#f1e05a"/><rect x="400.68" y="0" width="11.47" height="8" fill="#e34c26"/><rect x="412.16" y="0" width="6.89" height="8" fill="#4F5D95"/><rect x="419.04" y="0" width="6.83" height="8" fill="#663399"/><rect x="425.87" y="0" width="3.94" height="8" fill="#00B4AB"/><rect x="429.81" y="0" width="3.52" height="8" fill="#244776"/><rect x="433.33" y="0" width="3.32" height="8" fill="#ff3e00"/><rect x="436.64" y="0" width="2.85" height="8" fill="#f7523f"/><rect x="439.49" y="0" width="2.84" height="8" fill="#3572A5"/><rect x="442.33" y="0" width="2.19" height="8" fill="#DA3434"/><rect x="444.52" y="0" width="0.19" height="8" fill="#F05138"/><rect x="444.71" y="0" width="0.16" height="8" fill="#555555"/><rect x="444.87" y="0" width="0.09" height="8" fill="#89e051"/><rect x="444.96" y="0" width="0.02" height="8" fill="#384d54"/><rect x="444.98" y="0" width="0.02" height="8" fill="#A97BFF"/><rect x="445.00" y="0" width="0.00" height="8" fill="#438eff"/></g>
   <g transform="translate(25, 85)">
       <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-      <text x="15" y="0" class="lang">TypeScript <tspan class="pct">73.09%</tspan></text>
+      <text x="15" y="0" class="lang">TypeScript <tspan class="pct">73.12%</tspan></text>
     </g>
 <g transform="translate(25, 109)">
       <circle cx="5" cy="-4" r="5" fill="#b07219"/>
-      <text x="15" y="0" class="lang">Java <tspan class="pct">8.96%</tspan></text>
+      <text x="15" y="0" class="lang">Java <tspan class="pct">8.95%</tspan></text>
     </g>
 <g transform="translate(25, 133)">
       <circle cx="5" cy="-4" r="5" fill="#f34b7d"/>
@@ -36,7 +36,7 @@
     </g>
 <g transform="translate(25, 229)">
       <circle cx="5" cy="-4" r="5" fill="#663399"/>
-      <text x="15" y="0" class="lang">CSS <tspan class="pct">1.54%</tspan></text>
+      <text x="15" y="0" class="lang">CSS <tspan class="pct">1.53%</tspan></text>
     </g>
 <g transform="translate(25, 253)">
       <circle cx="5" cy="-4" r="5" fill="#00B4AB"/>
